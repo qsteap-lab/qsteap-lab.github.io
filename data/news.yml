@@ -1,3 +1,10 @@
+- date: '2026-12-12'
+  title: A new way to cool free electrons!
+  text: |-
+    Our new preprint is out: "Nanophotonic Cooling of Free Electrons Without Active Feedback"
+    The work takes inspiration from atomic physics and applies it for electron beams, with significant potential to improve cutting-edge microscopy and spectroscopy!
+  image: ''
+  link: https://arxiv.org/abs/2611.40398
 - date: '2026-09-29'
   title: The QSTEAP Lab website is live
   text: Welcome to the new home of the QSTEAP Lab — Quantum Science and Technology with Electrons, Atoms and Photons — at the University of Wisconsin–Madison. We are recruiting now!
